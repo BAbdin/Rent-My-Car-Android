@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Rent My Car</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Annuleren</string>
+    <string name="yes">Ja</string>
+    <string name="loading">Laden…</string>
+    <string name="error">Fout</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_rentals">Gehuurd</string>
+    <string name="nav_cars">Auto\'s</string>
+    <string name="nav_profile">Profiel</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Login</string>
+    <string name="login_username">Gebruikersnaam</string>
+    <string name="login_password">Wachtwoord</string>
+    <string name="login_button">Login</string>
+    <string name="login_error_title">Login Fout</string>
+    <string name="login_no_account">Nog geen account? Registreer</string>
+    
+    <!-- Register Screen -->
+    <string name="register_title">Registreer</string>
+    <string name="register_first_name">Voornaam</string>
+    <string name="register_last_name">Achternaam</string>
+    <string name="register_email">E-mailadres</string>
+    <string name="register_phone">Telefoonnummer</string>
+    <string name="register_password">Wachtwoord</string>
+    <string name="register_confirm_password">Bevestig wachtwoord</string>
+    <string name="register_button">Registreer</string>
+    <string name="register_error_title">Registratie Fout</string>
+    <string name="register_password_mismatch">Wachtwoorden komen niet overeen</string>
+    <string name="register_have_account">Al een account? Login</string>
+    
+    <!-- Profile Screen -->
+    <string name="profile_title">Profiel</string>
+    <string name="profile_eco_score">Eco Score</string>
+    <string name="profile_email">Emailadres</string>
+    <string name="profile_phone">Telefoonnummer</string>
+    <string name="profile_points">%1$s punten</string>
+    <string name="profile_not_provided">Niet ingevuld</string>
+    <string name="profile_logout">Uitloggen</string>
+    <string name="profile_logout_confirm_title">Uitloggen</string>
+    <string name="profile_logout_confirm_message">Weet je zeker dat je wilt uitloggen?</string>
+</resources>

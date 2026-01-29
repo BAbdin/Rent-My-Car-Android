@@ -1,0 +1,65 @@
+# Android / Gradle
+**/build/
+*/build/
+.gradle/
+build/
+.gradle-cache/
+captures/
+.externalNativeBuild/
+.cxx
+
+# IDEs
+/.idea/
+/.idea/*
+*.iml
+.vscode/
+
+# Local properties
+local.properties
+local.properties.backup
+
+# Signing keys (do NOT commit)
+*.jks
+*.keystore
+*.p12
+*.pem
+*.pk8
+*.pfx
+
+# Google / Firebase config (sensitive project keys)
+google-services.json
+GoogleService-Info.plist
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Archives / Outputs
+*.apk
+*.ap_
+*.aab
+*.zip
+*.jar
+
+# Logs / temporary
+*.log
+*.tmp
+*.temp
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+coverage/
+*.coverage
+jacoco.exec
+
+# Misc
+*.keystore.*
+*-keystore
+
+# Optionally ignore gradle wrapper caches (not the wrapper files)
+**/gradle/wrapper/dists/
